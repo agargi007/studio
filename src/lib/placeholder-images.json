@@ -1,3 +1,11 @@
+
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "1",
+      "description": "A serene landscape with a lake and mountains, to be used as a default placeholder.",
+      "imageUrl": "https://picsum.photos/seed/123/1024/768",
+      "imageHint": "serene landscape"
+    }
+  ]
 }
